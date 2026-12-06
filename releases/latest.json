@@ -1,11 +1,11 @@
 {
-  "version_code": 17,
-  "version_name": "1.6.8",
-  "release_date": "2026-12-06",
-  "apk_url": "https://github.com/Al-Zirr/kaffara-pro-releases/releases/download/v1.6.8/KaffaraPro_v1.6.8_debug.apk",
+  "version_code": 18,
+  "version_name": "1.6.9",
+  "release_date": "2026-12-07",
+  "apk_url": "https://github.com/Al-Zirr/kaffara-pro-releases/releases/download/v1.6.9/KaffaraPro_v1.6.9_debug.apk",
   "changelog": {
-    "ru": "Все меры приведены к своду мазхаба: мудд 576 г, ритль 432 г, дирхам 3,36 г, мискаль 4,8 г. Расширенный ввод теперь по хиджре: задержка считается по числу прошедших Рамаданов, можно указать, возместили до или после Рамадана. Новый вид вкладок «Пост» (кольцо прогресса) и «Конвертер» (вес, объём, расстояние, частые величины, дроби как в книгах, копирование нажатием). В «Доказательствах» — вывод мер от двух куллей. Полный перевод на 16 языков. Ваши расчёты и отметки сохраняются.",
-    "en": "All measures follow the madhhab table: mudd 576 g, ratl 432 g, dirham 3.36 g, mithqal 4.8 g. Advanced input now uses hijri years: the delay is the number of Ramadans passed, and you can mark whether days were made up before or after Ramadan. New look for the Post tab (progress ring) and the Converter (weight, volume, distance, common quantities, book-style fractions, tap to copy). Evidence now derives the measures from the two qullas. Full translation into 16 languages. Your calculations and marks are kept."
+    "ru": "Годы в расширенном вводе снова обычные (2020, 2023…), а задержка считается точно — по числу прошедших Рамаданов; можно указать, возместили до или после Рамадана. В годы с двумя Рамаданами (1997, 2030) приложение спросит, какой имеется в виду. Все меры по своду мазхаба: мудд 576 г, ритль 432 г, дирхам 3,36 г, мискаль 4,8 г. Новый вид вкладок «Пост» и «Конвертер» (вес, объём, расстояние, частые величины, дроби как в книгах, копирование нажатием). Полный перевод на 16 языков. Ваши расчёты и отметки сохраняются.",
+    "en": "Advanced input uses ordinary years again (2020, 2023…), and the delay is counted exactly by the number of Ramadans passed; you can mark whether days were made up before or after Ramadan. In years with two Ramadans (1997, 2030) the app asks which one is meant. All measures follow the madhhab table: mudd 576 g, ratl 432 g, dirham 3.36 g, mithqal 4.8 g. New look for the Post and Converter tabs (weight, volume, distance, common quantities, book-style fractions, tap to copy). Full translation into 16 languages. Your calculations and marks are kept."
   },
   "force_update": false
 }
