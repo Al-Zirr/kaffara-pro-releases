@@ -1,11 +1,11 @@
 {
-  "version_code": 16,
-  "version_name": "1.6.7",
-  "release_date": "2026-11-08",
-  "apk_url": "https://github.com/Al-Zirr/kaffara-pro-releases/releases/download/v1.6.7/KaffaraPro_v1.6.7_debug.apk",
+  "version_code": 17,
+  "version_name": "1.6.8",
+  "release_date": "2026-12-06",
+  "apk_url": "https://github.com/Al-Zirr/kaffara-pro-releases/releases/download/v1.6.8/KaffaraPro_v1.6.8_debug.apk",
   "changelog": {
-    "ru": "Вкладка «История» переименована в «Пост». Журнал отметок «Возместил»: под кнопками видно, сколько дней отмечено сегодня, а внизу карточки — журнал по датам. Повторное нажатие в тот же день спрашивает, сколько добавить. «Отменить» снимает 1 день с последней записи и показывает кнопку «Вернуть». Исправлен перенос слов на кнопках. Журнал входит в резервную копию.",
-    "en": "The \"History\" tab is now called \"Post\". Make-up log: the card shows how many days were marked today and a per-date log at the bottom. Pressing the button again on the same day asks how many days to add. \"Undo\" removes 1 day from the latest entry and offers a \"Restore\" action. Fixed button labels wrapping. The log is included in backups."
+    "ru": "Все меры приведены к своду мазхаба: мудд 576 г, ритль 432 г, дирхам 3,36 г, мискаль 4,8 г. Расширенный ввод теперь по хиджре: задержка считается по числу прошедших Рамаданов, можно указать, возместили до или после Рамадана. Новый вид вкладок «Пост» (кольцо прогресса) и «Конвертер» (вес, объём, расстояние, частые величины, дроби как в книгах, копирование нажатием). В «Доказательствах» — вывод мер от двух куллей. Полный перевод на 16 языков. Ваши расчёты и отметки сохраняются.",
+    "en": "All measures follow the madhhab table: mudd 576 g, ratl 432 g, dirham 3.36 g, mithqal 4.8 g. Advanced input now uses hijri years: the delay is the number of Ramadans passed, and you can mark whether days were made up before or after Ramadan. New look for the Post tab (progress ring) and the Converter (weight, volume, distance, common quantities, book-style fractions, tap to copy). Evidence now derives the measures from the two qullas. Full translation into 16 languages. Your calculations and marks are kept."
   },
   "force_update": false
 }
